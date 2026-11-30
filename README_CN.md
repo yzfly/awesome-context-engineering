@@ -455,6 +455,7 @@ LangChain 更多文章：
 
 - **[SoloPup Memory](https://github.com/OakcoderX/solopup-memory)**：DeepSeek Harness 文本记忆插件（公开测试），保留原始来源、全局/项目范围、条件与纠错记录；使用词法检索
 - **[json-schema-for-llms](https://github.com/carmenaresearch/json-schema-for-llms)**：TypeScript 库（MIT，无依赖；支持 Node 18+、Bun、Deno），把超出上下文窗口的大型 JSON 转成简短的 JSON Schema，附字段计数、取值范围和少量真实示例记录，让模型为完整数据编写解析器或 JSONPath，而不必读取数据本身；在含 20,000 条订单的测试文件上，936,288 个 token 的 JSON 变为 541 个 token 的 Schema（o200k）。`fits()` 无需调用模型即可报告后续文档中出现了 Schema 从未见过的字段
+- **[TokenDefrag](https://github.com/yuseferi/token-defrag)**：MIT 许可的命令行工具，用于减少 Claude Code 和 OpenCode 长会话的提示 token：在可选的实时模式下，于模型读取前缩短冗长的工具输出，并压缩 Claude Code 的旧对话轮次（作者 30 天自用历史中，200 次以上调用的会话估算节省 26%；在一次托管的 OpenCode 嘈杂构建测试中，提示 token 减少 28.4%）；也可离线回放本地会话，按缓存读写与重建分别计价来估算节省，并在影子模式下测量实时请求。
 
 ### 生产工具
 

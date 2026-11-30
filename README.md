@@ -457,6 +457,7 @@ Why compacting an agent's context is lossy compression, not free summarization â
 
 - **[SoloPup Memory](https://github.com/OakcoderX/solopup-memory)**: Public-beta DeepSeek Harness text-memory plugin with original-source references, project/global scope, conditions and correction history; lexical recall
 - **[json-schema-for-llms](https://github.com/carmenaresearch/json-schema-for-llms)**: TypeScript library (MIT, no dependencies; Node 18+, Bun, Deno) that turns JSON too large for the context window into a short JSON Schema with field counts, value ranges and a few real example records, so the model writes a parser or JSONPath for the full data instead of reading it; on a test file of 20,000 orders, 936,288 tokens of JSON became a 541-token schema (o200k). `fits()` reports when a later document has fields the schema has never seen, without a model call
+- **[TokenDefrag](https://github.com/yuseferi/token-defrag)**: MIT-licensed CLI that cuts prompt tokens in long Claude Code and OpenCode sessions: in opt-in live mode it shortens bulky tool output before the model reads it and condenses old Claude Code turns (estimated 26% saving on sessions of 200+ calls in the author's 30-day history; 28.4% fewer prompt tokens in a hosted OpenCode noisy-build test); it also replays local sessions offline to estimate savings, pricing cache reads, writes and rebuilds, and measures live requests in shadow mode.
 
 ### Production Tools
 
