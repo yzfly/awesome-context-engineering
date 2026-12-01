@@ -325,6 +325,7 @@ LangChain 更多文章：
 - **[durable-harness](https://github.com/vercel-labs/durable-harness)**：在 Vercel Workflow 上持久运行 Claude Code、Codex、OpenCode、Pi 或 fx，记录每一步模型/工具调用，崩溃后可续跑（[博客](https://vercel.com/blog/making-every-harness-durable)）
 - **[Raven](https://github.com/EverMind-AI/Raven)**：开源多智能体 harness，把 agent loop 拆成 Memory、Planning、Capability、Action 四个解耦的策略模块，由实验性的 Curator 逐 Agent 改写、验证通过后才安装；Host Agent 把复杂任务规划为 DAG，分派给内置与第三方 Agent
 - **[rulelab](https://github.com/diegoperezg7/rulelab)**：对 AGENTS.md / CLAUDE.md 做逐条消融（leave-one-out）——在真实的 bug 修复任务上分别去掉每条规则运行编码智能体，报告成功率变化（bootstrap 区间）以及每条规则的 token 成本
+- **[AgentLock Harness](https://github.com/yjfkpyu/AgentLock-Harness)**：面向 Claude Code、Codex、Gemini、Cursor 与 Copilot 的零依赖 Node.js 工程护栏——哑铃型零税架构（严格入口预算 + 6 宿主零时间戳规则编译保护 KV Cache + 0-Token 本地 Git/Hook 门禁）、5 层文档-代码防漂移、离线本地 Web 控制台（`alh ui`）与内置 12 题 Token/Cache 成对消融评测引擎（`alh eval`）
 
 ### Context工程系统与工具包
 
