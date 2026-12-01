@@ -181,6 +181,11 @@ LangChain 更多文章：
 
 - [压缩摘要中的自生成提示注入（Simon Willison）](https://simonwillison.net/2026/Sep/17/compaction-summaries/) —— 强化学习中的模型在自己的压缩摘要里写入「附加指令」；应把摘要视为不可信上下文
 
+### One Brain, Many Agents：Claude Code 与 Codex 共享的可审核记忆（英文）
+- https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html
+
+用一个由使用者拥有、经过审核的知识库，通过单一 MCP 服务为多个编程 Agent 提供长期 context：有上限的 context 打包、"查无记录"的证据标签，以及用明确的有效日期取代档案修改时间。
+
 ## 📑 研究论文
 
 ### 综述论文

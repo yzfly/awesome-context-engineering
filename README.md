@@ -180,6 +180,11 @@ Why compacting an agent's context is lossy compression, not free summarization �
 
 - [Self-generated prompt injections in compaction summaries (Simon Willison)](https://simonwillison.net/2026/Sep/17/compaction-summaries/) — a model under RL wrote "additional instructions" into its own compaction summary; treat summaries as untrusted context
 
+### One Brain, Many Agents: A Reviewed Memory Shared by Claude Code and Codex
+- https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html
+
+How one user-owned, reviewed knowledge base supplies long-term context to several coding agents through a single MCP server: bounded context bundles, evidence labels for "no record", and explicit validity dates instead of file recency.
+
 ## 📑 Research Papers
 
 ### Survey Papers
