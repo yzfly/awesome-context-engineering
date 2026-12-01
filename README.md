@@ -328,6 +328,7 @@ Why compacting an agent's context is lossy compression, not free summarization �
 - **[durable-harness](https://github.com/vercel-labs/durable-harness)**: runs Claude Code, Codex, OpenCode, Pi or fx durably on Vercel Workflow, recording every model/tool step so crashed runs resume ([blog](https://vercel.com/blog/making-every-harness-durable))
 - **[Raven](https://github.com/EverMind-AI/Raven)**: open-source multi-agent harness whose agent loop is split into four decoupled strategy modules (Memory, Planning, Capability, Action) that an experimental Curator rewrites per agent and installs only after verification; its host agent plans a complex task as a DAG and delegates the parts to built-in and third-party agents
 - **[rulelab](https://github.com/diegoperezg7/rulelab)**: leave-one-out ablation of AGENTS.md / CLAUDE.md — runs your coding agent on real bug-fix tasks without each rule and reports the change in success rate (bootstrap interval) and the tokens each rule costs
+- **[AgentLock Harness](https://github.com/yjfkpyu/AgentLock-Harness)**: Zero-dependency Node.js engineering guardrails for Claude Code, Codex, Gemini, Cursor & Copilot — Dumbbell Zero-Tax architecture (strict `AGENTS.md` budgets + zero-timestamp 6-host rule compilation + 0-token local Git/Hook enforcement), 5-layer doc-code anti-drift, offline Web Console (`alh ui`), and a built-in 12-case Token/Cache paired ablation eval engine (`alh eval`)
 
 ### Context Engineering Systems & Kits
 
