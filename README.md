@@ -512,6 +512,7 @@ So context engineering is just one small piece of an emerging thick layer of non
 - **[Model Context Protocol](https://modelcontextprotocol.io/introduction)**: Standardized context sharing
 - **[Filesystem Server](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)**: File-based context management
 - **[installed-api](https://github.com/ajwann/installed-api)**: MCP server (packaged as a Claude Code plugin) that answers Python and TypeScript API questions from the packages installed in the project rather than from model memory or web docs: signatures, docstrings, source and versions from the project's own interpreter, and `.d.ts` declarations from `node_modules`, returned as bounded excerpts instead of whole files; Python standard library only, no network requests
+- **[LogBrew MCP](https://github.com/LogBrewCo/mcp)**: Hosted MCP server (`https://logbrew.co/mcp`, OAuth) that gives a coding agent production context before it edits code: the failing issue, its stack trace, and the logs and trace for that error, from the projects you approve; Apache-2.0, works on the generous free tier
 - **Tool Integration**: Seamless context flow between tools
 
 ## 🤝 Contributing
