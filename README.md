@@ -457,6 +457,7 @@ Why compacting an agent's context is lossy compression, not free summarization â
 
 - **[SoloPup Memory](https://github.com/OakcoderX/solopup-memory)**: Public-beta DeepSeek Harness text-memory plugin with original-source references, project/global scope, conditions and correction history; lexical recall
 - **[json-schema-for-llms](https://github.com/carmenaresearch/json-schema-for-llms)**: TypeScript library (MIT, no dependencies; Node 18+, Bun, Deno) that turns JSON too large for the context window into a short JSON Schema with field counts, value ranges and a few real example records, so the model writes a parser or JSONPath for the full data instead of reading it; on a test file of 20,000 orders, 936,288 tokens of JSON became a 541-token schema (o200k). `fits()` reports when a later document has fields the schema has never seen, without a model call
+- **[ValorBrain](https://valorbrain.com.br/?utm_source=awesome-context-engineering&utm_medium=diretorio&utm_campaign=autoridade)**: Hosted shared memory for teams of AI agents over remote MCP (Streamable HTTP, OAuth 2.1). Agents write dated keyed facts with an authority level, so a newer or human-confirmed fact supersedes a stale note instead of competing with it at retrieval; it also keeps decisions, lessons, task state and handoffs between agents and sessions, isolated per tenant. MIT CLI: [valorbrain-cli](https://github.com/ValorBrain/valorbrain-cli)
 
 ### Production Tools
 
