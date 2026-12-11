@@ -256,6 +256,7 @@ LangChain 更多文章：
 - [Seeing, Maintaining, and Learning](https://arxiv.org/abs/2610.19366) —— 多模态智能体记忆综述
 - [SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents](https://arxiv.org/abs/2610.21082) —— 评测科研 agent 在关键节点上像 Principal Investigator 一样做判断的能力。248 道题来自 6 个月真实研究中资深研究者对 LLM agent 的纠正，覆盖 26 个项目、6 个学科。5 个前沿模型里有 4 个正确率低于瞎蒙，最好的那一个也只有 63.5%，而无领域背景知识的人类轻松达到 73.4%。
 - [Agent Memory as Rate-Limited Filtering](https://arxiv.org/abs/2611.02361) —— 在基于策略的访问日志基准上，读取完整事件历史的模型随历史变长而掉点，给出显式当前状态的模型保持在 96–98% 左右；显式状态胜出的历史长度随读取模型能力增强而变长
+- [Spine: Compiling Subtask Trees into Structured Context for Long-Horizon Coding Agents](https://arxiv.org/abs/2610.37224) —— 将智能体显式声明的子任务树（`Open`、`Close`、`Next`、`Spawn`）即时编译为保持前缀缓存命中的线性上下文；在 SWE-Milestone 与 ProgramBench 上提分 11.8%–17.3%，总成本降低 32.4%–73.7%（[代码](https://github.com/GhabiX/SpineCodex)）
 
 **Harness 工程与技能**
 - [Harness²: Recursive Agent Harnessing for an Open World](https://arxiv.org/abs/2610.14224)（[代码](https://github.com/google-research/harness2)）
@@ -462,6 +463,7 @@ LangChain 更多文章：
 - **[Context Attachment Manager](https://github.com/chipfighter/context-attachment-manager)**：面向 Codex、Claude Code 等编程智能体多图长对话的本地插件：之前的图改成只写一次、之后不再变的简短占位符，提示缓存照常命中；模型需要时按编号取回原图，对话压缩之后也可以
 - **[sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)**：本地 MCP 服务器（MIT，已发布到 PyPI），把 Obsidian 或 Markdown 笔记文件夹索引进单个 SQLite 文件，以 `[[wikilinks]]` 作为图的边，为 Claude Code、Cursor 和 Codex 提供 Graph RAG 召回
 - **[MemoryRouter](https://memoryrouter.ai)**：托管记忆层，把同一个用户的上下文带到 ChatGPT、Claude、Cowork、Claude Code、Codex、OpenClaw 以及其他 MCP 客户端；智能体通过远程 MCP 服务器写入与召回该用户的记忆，已保存的上下文可跨压缩与模型切换保留
+- **[SpineCodex & Spine SDK](https://github.com/GhabiX/SpineCodex)**：开源的 OpenAI Codex CLI 发行版（`@spinejit/spine-codex`）与可移植 TypeScript/WASM SDK 及宿主插件（[`GhabiX/spine-plugin`](https://github.com/GhabiX/spine-plugin)，支持 Pi 与 DeepSeek Harness），通过维护持久化子任务树 `SpineTree`，在活跃后缀处将已完成子任务折叠为返回结论，同时保持未完成父任务上下文逐字节不变以复用前缀缓存（Apache-2.0）
 
 ### 生产工具
 
