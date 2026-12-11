@@ -439,6 +439,7 @@ LangChain 更多文章：
 - **[Context Guru](https://github.com/rossoctl/context-guru)**：provider 无关的上下文引擎，结合 prompt 缓存管理、工具输出过滤与上下文压缩，支持 Claude Code 与 Codex 集成
 - **[Sunstone](https://github.com/space-bacon/sunstone-vscode)**：源码可见（BSL 1.1）的 VS Code 扩展，在本机为你打开的文件夹建立索引，并为模型选择器中的任意模型（包括 Copilot 的模型）提供检索这些文件夹的工具；对于你自己的模型服务器，窗口容纳不下的对话轮次和工具结果会被折叠进同一个本地存储，在与问题最相关时取回，并提供一个 recall 工具用于检索这些内容
 - **[OKF Agent Memory](https://github.com/okf-memory/okf-agent-memory)**：基于 Open Knowledge Format v0.2 的 Git 原生编程智能体项目记忆：双记忆设计把行为规则放在常驻文件、把领域知识放进可检索存储（内存 BM25），内置 MCP 服务器；MIT
+- **[Helix Foundry](https://github.com/HelixDB/helix-foundry)** ⭐2.2k：把公司的数据库、SaaS 工具和文档整合成一个本体（ontology），智能体通过 MCP 查询，每条事实都附有来源
 
 - **[ctxprune](https://github.com/riceharvest/ctxprune)**：面向 Agent 的上下文裁剪。提供 Claude Code、Codex、Hermes 的无损钩子和 MCP 服务器（`uvx ctxprune mcp`），在不丢失内容的前提下压缩日志、JSON/MCP 输出和测试输出；另有小型 CPU/ONNX token 分类模型（类似 LLMLingua-2）用于有损裁剪，保留 ID、路径和数字（`pip install ctxprune`）
 - **[mu](https://github.com/qybaihe/mu)**：基于 pi 的编程智能体，把上下文决策交给小型判定模型：长工具输出逐块判定，只有当前需要的部分进入上下文，其余存档并留指针；上下文超过阈值时，过时的工具结果替换为一行占位；压缩按段落取舍，不写摘要；失败测试日志中完全重复的内容可无损折叠（作者 7 份最大的真实日志共减少 51% 字符）
