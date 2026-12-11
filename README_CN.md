@@ -465,6 +465,7 @@ LangChain 更多文章：
 - **[sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)**：本地 MCP 服务器（MIT，已发布到 PyPI），把 Obsidian 或 Markdown 笔记文件夹索引进单个 SQLite 文件，以 `[[wikilinks]]` 作为图的边，为 Claude Code、Cursor 和 Codex 提供 Graph RAG 召回
 - **[MemoryRouter](https://memoryrouter.ai)**：托管记忆层，把同一个用户的上下文带到 ChatGPT、Claude、Cowork、Claude Code、Codex、OpenClaw 以及其他 MCP 客户端；智能体通过远程 MCP 服务器写入与召回该用户的记忆，已保存的上下文可跨压缩与模型切换保留
 - **[SpineCodex & Spine SDK](https://github.com/GhabiX/SpineCodex)**：开源的 OpenAI Codex CLI 发行版（`@spinejit/spine-codex`）与可移植 TypeScript/WASM SDK 及宿主插件（[`GhabiX/spine-plugin`](https://github.com/GhabiX/spine-plugin)，支持 Pi 与 DeepSeek Harness），通过维护持久化子任务树 `SpineTree`，在活跃后缀处将已完成子任务折叠为返回结论，同时保持未完成父任务上下文逐字节不变以复用前缀缓存（Apache-2.0）
+- **[QuoteMem](https://github.com/QuoteMem/QuoteMem)**：AI 智能体长期记忆服务（MIT），在本机运行，调用用户选择的对话和向量模型服务。每条记忆是一句简短陈述，用 UTF-8 字节区间绑定到它出自的原话；更新写入新版本，旧版本保留并标为已替换；遗忘是「准备 + 确认」两步调用，留下墓碑，审核步骤会检查它；每个审核决定连同当时比较的已有记忆一起保存。Claude Code、Codex CLI、Cursor、OpenCode、Gemini CLI、Cline、goose、OpenClaw 和 DSH 的插件共用一个本地服务，任何 MCP 客户端也能使用它的记忆工具（`npx -y quotemem mcp`）
 
 ### 生产工具
 
