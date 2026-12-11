@@ -379,6 +379,7 @@ LangChain 更多文章：
 - **[Payo](https://github.com/uttam-gelot/payo)**：交互式 CLI，只问一次项目技术栈，然后生成 AGENTS.md、`.agents/skills/` 下的项目技能，以及在智能体跳过规则时阻止 push 的 git 与智能体 hooks。支持 Claude Code、Cursor、Codex 和 Copilot。MIT
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)**：只读的 CLAUDE.md、AGENTS.md、GEMINI.md 和 SKILL.md 检查工具（CLI 和 MCP server），列出每个 agent 启动时实际加载哪些文件、哪些因大小上限被截断，并估算每个文件的 token 开销
 - **[ApeMind](https://apemind.ai/)**：企业级 RAG、知识库与 AI Agent 上下文检索平台，融合向量、全文、知识图谱与多模态检索，支持 MinerU / Mistral OCR / LlamaParse 文档解析、外部 MCP 工具集成、版本化问答集评测与私有化部署（开源内核：[ApeRAG](https://github.com/apecloud/ApeRAG)）
+- **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)**：面向编程智能体的基于 AST 的语义代码搜索——`ccc` 用 tree-sitter 按语法切分仓库代码，在本地或通过云端模型生成嵌入并存入 sqlite-vec，增量更新索引，并通过 CLI、Agent Skill 和 stdio MCP 服务器提供语义搜索与相似代码查找，可接入 Claude Code、Codex、Cursor、OpenCode 及任何 MCP 客户端
 
 ### 开发框架
 
