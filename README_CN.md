@@ -378,6 +378,7 @@ LangChain 更多文章：
 - **[Compass](https://github.com/EdwardBatt/Compass)**：以纯 Markdown 存放在仓库中的分层项目记忆：地图把每个任务路由到一条有长度上限的笔记和对应源码；CI lint 在笔记腐化时（失效路径、复制代码的笔记、被手改的规则文件）直接报错。一份配置即可生成 Claude Code、Cursor、Gemini、Antigravity 和 AGENTS.md 的规则
 - **[Payo](https://github.com/uttam-gelot/payo)**：交互式 CLI，只问一次项目技术栈，然后生成 AGENTS.md、`.agents/skills/` 下的项目技能，以及在智能体跳过规则时阻止 push 的 git 与智能体 hooks。支持 Claude Code、Cursor、Codex 和 Copilot。MIT
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)**：只读的 CLAUDE.md、AGENTS.md、GEMINI.md 和 SKILL.md 检查工具（CLI 和 MCP server），列出每个 agent 启动时实际加载哪些文件、哪些因大小上限被截断，并估算每个文件的 token 开销
+- **[ApeMind](https://apemind.ai/)**：企业级 RAG、知识库与 AI Agent 上下文检索平台，融合向量、全文、知识图谱与多模态检索，支持 MinerU / Mistral OCR / LlamaParse 文档解析、外部 MCP 工具集成、版本化问答集评测与私有化部署（开源内核：[ApeRAG](https://github.com/apecloud/ApeRAG)）
 
 ### 开发框架
 

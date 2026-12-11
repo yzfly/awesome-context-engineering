@@ -381,6 +381,7 @@ Why compacting an agent's context is lossy compression, not free summarization â
 - **[Compass](https://github.com/EdwardBatt/Compass)**: Tiered project memory for coding agents, kept in the repo as plain Markdown: a map routes each task to one capped note and the source, and a CI lint fails when notes rot (dead paths, notes that copy code, hand-edited rules). One config generates the rules for Claude Code, Cursor, Gemini, Antigravity and AGENTS.md
 - **[Payo](https://github.com/uttam-gelot/payo)**: Interactive CLI that asks about your stack once, then writes AGENTS.md, project skills under `.agents/skills/`, and git and agent hooks that block a push when the agent skips the rules. Works with Claude Code, Cursor, Codex and Copilot. MIT
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)**: Read-only linter and MCP server for CLAUDE.md, AGENTS.md, GEMINI.md and SKILL.md that shows which files each agent loads at session start, what gets cut by size limits (such as Codex's 32 KiB AGENTS.md budget) and an estimated token cost per file
+- **[ApeMind](https://apemind.ai/)**: Enterprise RAG, knowledge base, and AI agent platform combining vector, full-text, knowledge graph, and multimodal context retrieval with configurable document parsing (MinerU, Mistral OCR, LlamaParse), MCP tool integration, versioned Q&A evaluation, and private deployment (open-source core: [ApeRAG](https://github.com/apecloud/ApeRAG))
 
 ### Development Frameworks
 
