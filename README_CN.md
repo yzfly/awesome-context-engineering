@@ -406,6 +406,7 @@ LangChain 更多文章：
 - **[LeanCTX (lean-ctx)](https://github.com/yvgude/lean-ctx)**：面向 AI agent 的上下文智能层——单个本地 Rust 二进制决定 agent 读取、记忆与保存什么；token 减少 60–90%，提供 76 个 MCP 工具，本地优先
 - **[headroom](https://github.com/headroomlabs-ai/headroom)**：在内容进入 LLM 前压缩工具输出/日志，节省 60-95% 的 token
 - **[Mnemonic Proxy](https://github.com/lastreload/mnemonic-proxy)**：面向编程智能体的 HTTP 代理，在屏蔽较旧工具输出的同时保留逐字存档，供模型按需调用工具检索；在支持的后端上保存和恢复推理引擎状态
+- **[PMM](https://github.com/Shadow-Weave/PMM)**：面向长视频问答的开源记忆系统，将带时间戳的画面描述和语音转写整理为多尺度记忆。智能体用 Python 搜索记忆，按需回看选定片段，让每轮推理聚焦当前需要的证据。
 - **[Accordion](https://github.com/a-Fig/Accordion)**：一个 pi 扩展,将 agent 的整个上下文窗口渲染为实时"地图",并通过可插拔的"conductor"(对各块相关性打分)在后台折叠(可逆地压缩)相关性较低的块,替代有损的全量压缩
 - **[Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)**：通过 MCP 为 Claude Code、Cursor、VS Code 和 ChatGPT 提供托管的持久记忆，支持 API Key 或 OAuth；依据被召回记忆是否有帮助调整排序
 - **[Cloud Alter Ego](https://github.com/SebastiaanBoon/cloud-alter-ego)**：远程 MCP 连接器，让每个 AI 对话都能使用你的规则、个人资料、上下文、日志和工作手册，以纯 Markdown 文件存放在你自己的 OneDrive、Google Drive、Dropbox、GitHub 或 Azure DevOps 中，服务器不保存内容。面向开发者的 MIT 模板
