@@ -467,6 +467,7 @@ LangChain 更多文章：
 - **[SpineCodex & Spine SDK](https://github.com/GhabiX/SpineCodex)**：开源的 OpenAI Codex CLI 发行版（`@spinejit/spine-codex`）与可移植 TypeScript/WASM SDK 及宿主插件（[`GhabiX/spine-plugin`](https://github.com/GhabiX/spine-plugin)，支持 Pi 与 DeepSeek Harness），通过维护持久化子任务树 `SpineTree`，在活跃后缀处将已完成子任务折叠为返回结论，同时保持未完成父任务上下文逐字节不变以复用前缀缓存（Apache-2.0）
 - **[QuoteMem](https://github.com/QuoteMem/QuoteMem)**：AI 智能体长期记忆服务（MIT），在本机运行，调用用户选择的对话和向量模型服务。每条记忆是一句简短陈述，用 UTF-8 字节区间绑定到它出自的原话；更新写入新版本，旧版本保留并标为已替换；遗忘是「准备 + 确认」两步调用，留下墓碑，审核步骤会检查它；每个审核决定连同当时比较的已有记忆一起保存。Claude Code、Codex CLI、Cursor、OpenCode、Gemini CLI、Cline、goose、OpenClaw 和 DSH 的插件共用一个本地服务，任何 MCP 客户端也能使用它的记忆工具（`npx -y quotemem mcp`）
 - **[TokenDefrag](https://github.com/yuseferi/token-defrag)**：MIT 许可的命令行工具，用于减少 Claude Code 和 OpenCode 长会话的提示 token：在可选的实时模式下，于模型读取前缩短冗长的工具输出，并压缩 Claude Code 的旧对话轮次（作者 30 天自用历史中，200 次以上调用的会话估算节省 26%；在一次托管的 OpenCode 嘈杂构建测试中，提示 token 减少 28.4%）；也可离线回放本地会话，按缓存读写与重建分别计价来估算节省，并在影子模式下测量实时请求。
+- **[Miaomory](https://github.com/eggypi/miaomory)**：Codex 与 Claude Code 在同一台电脑上共享记忆库，两个助手都能检索偏好，并按消息编号读回当时的原话。
 
 ### 生产工具
 
