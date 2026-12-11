@@ -470,6 +470,7 @@ LangChain 更多文章：
 - **[TokenDefrag](https://github.com/yuseferi/token-defrag)**：MIT 许可的命令行工具，用于减少 Claude Code 和 OpenCode 长会话的提示 token：在可选的实时模式下，于模型读取前缩短冗长的工具输出，并压缩 Claude Code 的旧对话轮次（作者 30 天自用历史中，200 次以上调用的会话估算节省 26%；在一次托管的 OpenCode 嘈杂构建测试中，提示 token 减少 28.4%）；也可离线回放本地会话，按缓存读写与重建分别计价来估算节省，并在影子模式下测量实时请求。
 - **[Miaomory](https://github.com/eggypi/miaomory)**：Codex 与 Claude Code 在同一台电脑上共享记忆库，两个助手都能检索偏好，并按消息编号读回当时的原话。
 - **[cocomem](https://github.com/cocoindex-io/cocomem)**：在本地搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话历史，对磁盘上已有的日志建立 SQLite FTS5 全文索引，无需模型，提供 CLI 和 MCP 服务器
+- **[Forgetless](https://github.com/pzzaworks/forgetless)**：Rust 库（MIT），对文本、代码、PDF 和图片进行分块和去重，并用本地嵌入模型打分，把大量输入压缩到指定的 token 预算内；也可作为 HTTP 服务运行
 
 ### 生产工具
 

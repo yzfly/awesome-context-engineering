@@ -473,6 +473,7 @@ Why compacting an agent's context is lossy compression, not free summarization â
 - **[TokenDefrag](https://github.com/yuseferi/token-defrag)**: MIT-licensed CLI that cuts prompt tokens in long Claude Code and OpenCode sessions: in opt-in live mode it shortens bulky tool output before the model reads it and condenses old Claude Code turns (estimated 26% saving on sessions of 200+ calls in the author's 30-day history; 28.4% fewer prompt tokens in a hosted OpenCode noisy-build test); it also replays local sessions offline to estimate savings, pricing cache reads, writes and rebuilds, and measures live requests in shadow mode.
 - **[Miaomory](https://github.com/eggypi/miaomory)**: Codex and Claude Code share a local memory store. Either assistant can search for a preference and use the message ID to retrieve its original wording.
 - **[cocomem](https://github.com/cocoindex-io/cocomem)**: Local search over the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor; SQLite FTS5 over the logs already on disk, no model, with a CLI and an MCP server
+- **[Forgetless](https://github.com/pzzaworks/forgetless)**: Rust library (MIT) that fits large inputs into a token budget by chunking and deduplicating text, code, PDFs and images and scoring the chunks with local embeddings; also runs as an HTTP server
 
 ### Production Tools
 
