@@ -475,6 +475,7 @@ Why compacting an agent's context is lossy compression, not free summarization â
 - **[cocomem](https://github.com/cocoindex-io/cocomem)**: Local search over the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor; SQLite FTS5 over the logs already on disk, no model, with a CLI and an MCP server
 - **[Forgetless](https://github.com/pzzaworks/forgetless)**: Rust library (MIT) that fits large inputs into a token budget by chunking and deduplicating text, code, PDFs and images and scoring the chunks with local embeddings; also runs as an HTTP server
 - **[Mirabase](https://github.com/mirabase/mirabase)**: Open-source engine combining versioned files, indexed search, and source-cited agent memory, with a context compiler that returns the passages and memories a task needs within a token budget over REST and MCP
+- **[ValorBrain](https://docs.valorbrain.com.br/en/docs/concepts/how-retrieval-works)**: Hosted memory server for teams of coding agents, over remote MCP. Facts are stored as dated keyed facts with an authority level, so when a value changes the newer or human-confirmed one wins at retrieval instead of the stale note coming back next to it. Retrieval is BM25 plus dense vectors fused by RRF, then a cross-encoder rerank and MMR; the linked page documents each stage
 
 ### Production Tools
 
