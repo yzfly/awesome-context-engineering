@@ -488,6 +488,7 @@ Why compacting an agent's context is lossy compression, not free summarization â
 - **[Aident Loadout](https://aident.ai/)**: Hosted MCP server, CLI and Skill for agent tool context: agents search actions by intent and fetch the live schema only for the action they run, can start from 400+ expert-built Skills, and never see raw API keys (credentials stay in Aident Vault, outside the model context)
 - **[catude](https://github.com/catude/catude)**: Free, open-source (MIT) terminal app for Claude Code that shows what loads into the context window of each session, switches skills and MCP servers off per project, and explains where tokens went (`catude why`)
 - **[Sharpen](https://github.com/melthond/sharpen)**: Claude Code plugin that, when turned on, builds each eligible prompt's context from the conversation, the codebase and the installed skills, agents and MCP tools, and shows the rewritten prompt for approval before it runs
+- **[ctxflow.sh](https://ctxflow.sh)**: Records the context an agent retrieved (document, version, chunk, hash) through OpenTelemetry SDKs for Python, Node.js and PHP, and flags answers built on stale or deleted sources; hosted, SDKs Apache-2.0
 
 ## ðŸ’¡ Expert Insights
 
