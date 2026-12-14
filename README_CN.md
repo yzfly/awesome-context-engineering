@@ -337,6 +337,7 @@ LangChain 更多文章：
 - **[Agent Skills for Context Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering)** ⭐18.2k：面向上下文工程与多代理架构的 Agent Skills 集合
 - **[XERJ](https://github.com/xerj-org/xerj)** ⭐14.2k：面向智能体的本地优先搜索引擎与 MCP 服务器，单个 Rust 程序为代码、文档、日志、CSV/JSONL 与 PDF 建立 BM25、向量与混合检索，替代耗 token 的 grep/sed
 - **[Context工程入门](https://github.com/coleam00/context-engineering-intro)** ⭐13.9k：面向 AI 编程助手的上下文工程入门方法论
+- **[CocoIndex](https://github.com/cocoindex-io/cocoindex)** ⭐12.0k：面向智能体上下文的增量数据框架：用 Python 声明数据源（本地文件、S3、Google Drive、Postgres 表、Kafka 等）到向量索引、数据库和知识图谱的转换，Rust 引擎持续保持同步，只重新处理变化的部分
 - **[Context-Engineering（jasontang-ai）](https://github.com/jasontang-ai/Context-Engineering)** ⭐9.3k：受 Karpathy 启发的上下文工程第一性原理手册
 - **[GSD-2](https://github.com/gsd-build/gsd-2)** ⭐7.8k：支持智能体长时自主工作的元提示／上下文工程系统
 - **[MineContext](https://github.com/volcengine/MineContext)** ⭐5.5k：火山引擎主动式上下文感知 AI 伙伴
