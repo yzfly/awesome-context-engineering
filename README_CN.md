@@ -473,6 +473,7 @@ LangChain 更多文章：
 - **[cocomem](https://github.com/cocoindex-io/cocomem)**：在本地搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话历史，对磁盘上已有的日志建立 SQLite FTS5 全文索引，无需模型，提供 CLI 和 MCP 服务器
 - **[Forgetless](https://github.com/pzzaworks/forgetless)**：Rust 库（MIT），对文本、代码、PDF 和图片进行分块和去重，并用本地嵌入模型打分，把大量输入压缩到指定的 token 预算内；也可作为 HTTP 服务运行
 - **[Mirabase](https://github.com/mirabase/mirabase)**：开源的智能体上下文引擎，为带版本的文件建索引并提炼出带出处的记忆，再由上下文组装按 token 预算返回任务所需的段落与记忆，支持 REST 和 MCP
+- **[COG Second Brain](https://github.com/huytieu/COG-second-brain)**：MIT 许可的 Obsidian 知识库，由纯 Markdown 和 git 组成，供 Claude Code、Cursor、Gemini CLI 和 Codex 作为长期记忆使用，包含 49 个技能，用于归档笔记、维护带出处的人物档案，并对照实际环境重新核验已存储的记忆
 
 ### 生产工具
 
