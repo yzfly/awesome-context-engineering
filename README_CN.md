@@ -417,6 +417,8 @@ LangChain 更多文章：
 - **[LLMLingua](https://github.com/microsoft/LLMLingua)**：prompt压缩，加速并降低LLM推理成本
 - **[LLMSlim](https://github.com/Thanatos9404/llmslim)**：开源（MIT）的 Python 上下文压缩库，面向 RAG 与智能体：在严格的 token 预算内按查询相关性选择内容单元（词法评分，或可选的 2200 万参数交叉编码器），并公开了与 LLMLingua-2、LongLLMLingua 的可复现对比基准
 - **[Cognee](https://github.com/topoteretes/cognee)**：开源 AI 记忆平台，通过自托管知识图谱引擎为智能体提供跨会话的持久长期记忆
+- **[ContextNest](https://github.com/PromptOwl/ContextNest)**：带审批的版本化 Markdown 知识库，AI 智能体通过 MCP 读取，变更经人工批准后才对智能体可见（[规范](https://github.com/PromptOwl/context-nest-spec)）
+
 - **[Graphiti](https://github.com/getzep/graphiti)**：为 AI 智能体构建实时、时序感知知识图谱的框架（Zep 记忆基础设施的核心引擎）
 - **[Supermemory](https://github.com/supermemoryai/supermemory)**：快速、可扩展的记忆与上下文引擎，提供统一 Memory API，支持完全本地运行
 - **[skillreaper](https://github.com/thousandflowers/skillreaper)**：基于会话记录统计智能体加载的 context 中真正被调用的比例（技能、MCP 服务器、子智能体、hooks），并可逆地清理未使用的部分
