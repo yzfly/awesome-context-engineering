@@ -340,6 +340,7 @@ Why compacting an agent's context is lossy compression, not free summarization �
 - **[Agent Skills for Context Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering)** ⭐18.2k: Collection of Agent Skills for context engineering and multi-agent architectures
 - **[XERJ](https://github.com/xerj-org/xerj)** ⭐14.2k: Local-first search engine and MCP server for agents — one Rust binary indexes code, docs, logs, CSV/JSONL and PDFs for BM25, vector and hybrid search instead of grep/sed token waste
 - **[Context Engineering Intro](https://github.com/coleam00/context-engineering-intro)** ⭐13.9k: Context engineering introduction and methodology for AI coding assistants
+- **[CocoIndex](https://github.com/cocoindex-io/cocoindex)** ⭐12.0k: Incremental data framework for agent context: declare in Python how sources (local files, S3, Google Drive, Postgres tables, Kafka) map to vector indexes, databases and knowledge graphs, and a Rust engine keeps them in sync, reprocessing only what changed
 - **[Context-Engineering (jasontang-ai)](https://github.com/jasontang-ai/Context-Engineering)** ⭐9.3k: Karpathy-inspired first-principles handbook for context engineering
 - **[GSD-2](https://github.com/gsd-build/gsd-2)** ⭐7.8k: Meta-prompting / context engineering system enabling long-running autonomous agent work
 - **[MineContext](https://github.com/volcengine/MineContext)** ⭐5.5k: Volcengine's proactive, context-aware AI companion
