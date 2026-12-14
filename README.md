@@ -422,7 +422,6 @@ Why compacting an agent's context is lossy compression, not free summarization �
 - **[LLMSlim](https://github.com/Thanatos9404/llmslim)**: Open-source (MIT) Python context compression for RAG and agents. It selects query-relevant units under a hard token budget, lexically or with an optional 22M cross-encoder, and publishes a reproducible head-to-head against LLMLingua-2 and LongLLMLingua
 - **[Cognee](https://github.com/topoteretes/cognee)**: Open-source AI memory platform giving agents persistent long-term memory via a self-hosted knowledge-graph engine
 - **[ContextNest](https://github.com/PromptOwl/ContextNest)**: Versioned Markdown knowledge with approvals that AI agents read over MCP, so a person approves changes before agents read them ([spec](https://github.com/PromptOwl/context-nest-spec))
-
 - **[Graphiti](https://github.com/getzep/graphiti)**: Framework for building real-time, temporal knowledge graphs for AI agents (the engine behind Zep's memory)
 - **[Supermemory](https://github.com/supermemoryai/supermemory)**: Fast, scalable memory + context engine with a single Memory API; supports fully local runs
 - **[skillreaper](https://github.com/thousandflowers/skillreaper)**: Measures what share of an agent's loaded context ever actually fires — skills, MCP servers, subagents, hooks — from session transcripts, then prunes the unused parts reversibly
