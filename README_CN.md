@@ -532,6 +532,7 @@ LangChain 更多文章：
 - **[文件系统服务器](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)**：基于文件的context管理
 - **[installed-api](https://github.com/ajwann/installed-api)**：MCP 服务器（以 Claude Code 插件形式提供），根据项目中实际安装的包回答 Python 和 TypeScript API 问题，而不是依赖模型记忆或网页文档：从项目自身的解释器获取签名、文档字符串、源码和版本，从 `node_modules` 读取 `.d.ts` 声明，只返回有长度上限的片段而非整个文件；仅使用 Python 标准库，不发起网络请求
 - **[LogBrew MCP](https://github.com/LogBrewCo/mcp)**：托管 MCP 服务器（`https://logbrew.co/mcp`，OAuth），在编程 Agent 改代码前提供线上运行的context：出错的 issue、堆栈，以及该错误的日志和链路，只读取你授权的项目；Apache-2.0 开源，LogBrew 免费套餐即可使用
+- **[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com)**：零鉴权远程 Streamable HTTP MCP 服务器（`https://healthvietnam.com/mcp`）与 5 个渐进式披露临床/营养 `SKILL.md` 技能包，基于二级医学知识图谱、15 语种健康参考目录（8 个实时站点 + 7 个语言入口）和 16 个核心浏览器本地临床计算器（共 41 个计算器/筛查工具，其中 37 个通过无状态 MCP/JSON API 提供）；CC BY 4.0 协议，无需 API Key 或注册
 - **工具集成**：工具间无缝context流动
 
 ## 🤝 贡献指南
