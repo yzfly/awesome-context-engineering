@@ -392,6 +392,7 @@ Why compacting an agent's context is lossy compression, not free summarization �
 
 ### Memory & Compression
 
+- **[compactionguard](https://github.com/aniketatgithub/compactionguard)**: Prevention loop for context compaction: a PreCompact hook snapshots constraints/decisions to a local store and emits preserve-instructions, a SessionStart(compact) hook re-injects anything compaction dropped, and an audit command reports retained/mutated/dropped constraints with a retention score. Host-agnostic (Claude Code JSONL, generic JSONL, plain text), local-only, stdlib-only Python
 - **[claude-mem](https://github.com/thedotmack/claude-mem)**: Persistent cross-session memory for Claude Code that automatically captures, compresses, and re-injects context across sessions
 - **[caveman](https://github.com/JuliusBrussee/caveman)** ⭐115k: Viral skill + proxy that cuts coding-agent output tokens ~65% by making the agent talk tersely
 - **[Hindsight](https://github.com/vectorize-io/hindsight)** ⭐53.2k: Agent memory that learns — consolidates experiences into reusable knowledge
