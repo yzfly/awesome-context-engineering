@@ -389,6 +389,7 @@ LangChain 更多文章：
 
 ### 记忆与压缩
 
+- **[compactionguard](https://github.com/aniketatgithub/compactionguard)**：上下文压缩的预防闭环：PreCompact 钩子将约束/决策快照到本地存储并生成保留指令，SessionStart(compact) 钩子回注压缩时丢失的内容，audit 命令报告保留/变异/丢失的约束及保留率。宿主无关（Claude Code JSONL、通用 JSONL、纯文本），纯本地运行，仅用 Python 标准库
 - **[claude-mem](https://github.com/thedotmack/claude-mem)**：面向 Claude Code 的跨会话持久记忆，自动捕获、压缩并在会话间回注上下文
 - **[caveman](https://github.com/JuliusBrussee/caveman)** ⭐115k：爆火的技能 + 代理，让编程智能体用极简语言回答，输出 token 减少约 65%
 - **[Hindsight](https://github.com/vectorize-io/hindsight)** ⭐53.2k：会学习的智能体记忆，把经历整合为可复用知识
