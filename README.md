@@ -356,6 +356,7 @@ Why compacting an agent's context is lossy compression, not free summarization �
 - **[context-space](https://github.com/context-space/context-space)** ⭐812: Context engineering infrastructure built from MCPs and integrations
 - **[AI Badger](https://github.com/PVRLabs/aibadger)** ⭐78: Local-first tool that extracts focused, token-efficient repository context for AI chats, with Agent Skills for code review and coding-agent handoff
 - **[ax](https://github.com/Necmttn/ax)**: Local telemetry and recall graph for AI coding-agent sessions, costs, skills, routing, and hooks
+- **[Crawler](https://github.com/YaroslavKupriyanov/Crawler)**: Read-only MCP server and CLI in native C++ that hands an agent only the code it asks for: a folder map of classes and functions with line numbers, one method with every call site, or an exact line range, in one call instead of grep plus whole files
 - **[kit](https://github.com/cased/kit)**: Context engineering toolkit for AI dev tools, providing codebase mapping, symbol extraction, and code search
 - **[RepoPrompt CE](https://github.com/repoprompt/repoprompt-ce)**: Community edition of RepoPrompt, a native macOS context engineering app for AI coding agents, with an MCP CLI
 - **[DevProjex](https://github.com/Avazbek22/DevProjex)**: Builds clean, token-aware project context with GUI, TUI, CLI, and a read-only MCP server, plus live preview, secret redaction enforced in MCP mode, Git scopes, and syntax-aware compression.
