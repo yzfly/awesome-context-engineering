@@ -312,6 +312,11 @@ LangChain 更多文章：
    - 实战 AI agents 手册，涵盖 agentic 工作流与多智能体架构
    - 横跨 LangGraph、MCP/A2A、上下文工程、agent 记忆、评估与可观测性
 
+8. **[Token2Agent：S11 上下文工程](https://token2agent.com/zh-cn/stages/s11-context-engineering/)**
+   - 免费的上下文工程课程章节，属于一套 20 章、从 LLM 基础到 Agent 的学习路线
+   - token 预算、为什么 context 越多答案可能越差、为命中 prompt cache 而排序、超出预算时该删什么
+   - 含 context 长度、位置与缓存的动手实验；另有英文与繁体中文版
+
 ### 2026 上下文工程新动向：Harness、Skills 与协议
 
 - **[deepseek-harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)**：DeepSeek 官方开源 Agent 框架（2026-08）。追加式会话日志是模型上下文的*唯一*来源（"模型可见即已记录"），提示分节、工具 schema、技能与子 Agent 全部以可替换插件组合——上下文装配的参考设计

@@ -315,6 +315,11 @@ Why compacting an agent's context is lossy compression, not free summarization â
    - Practical AI agents handbook covering agentic workflows and multi-agent architecture
    - Spans LangGraph, MCP/A2A, context engineering, agent memory, evaluation, and observability
 
+8. **[Token2Agent: S11 Context Engineering](https://token2agent.com/en/stages/s11-context-engineering/)**
+   - Free course chapter on context engineering, part of a 20-chapter roadmap from LLM basics to agents
+   - Token budgets, why more context can make answers worse, ordering context for prompt caching, what to cut when over budget
+   - Hands-on experiments on context length, position and caching; also available in Traditional and Simplified Chinese
+
 ### Context Engineering in 2026: Harnesses, Skills & Protocols
 
 - **[deepseek-harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)**: DeepSeek's official open-source agent harness (Aug 2026). Its append-only session log is the *only* source of model context ("model-visible means logged"), with prompt sections, tool schemas, skills and sub-agents all composed as swappable plugins â€” a reference design for context assembly
