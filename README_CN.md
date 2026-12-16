@@ -353,6 +353,7 @@ LangChain 更多文章：
 - **[context-space](https://github.com/context-space/context-space)** ⭐812：从 MCP 与集成出发构建的上下文工程基础设施
 - **[AI Badger](https://github.com/PVRLabs/aibadger)** ⭐78：本地优先的工具，为 AI 聊天提取聚焦且节省 token 的代码库上下文，并提供用于代码审查和编程智能体交接的 Agent Skills
 - **[ax](https://github.com/Necmttn/ax)**：面向 AI 编程智能体会话、成本、技能、路由与 hooks 的本地遥测和召回图谱
+- **[Crawler](https://github.com/YaroslavKupriyanov/Crawler)**：原生 C++ 编写的只读 MCP 服务器与 CLI，只给智能体它要的代码：带行号的类与函数目录地图、某个方法及其全部调用点，或精确的行范围，一次调用即可，无需 grep 再打开整个文件
 - **[kit](https://github.com/cased/kit)**：面向 AI 开发工具的上下文工程工具包，提供代码库映射、符号抽取与代码搜索
 - **[RepoPrompt CE](https://github.com/repoprompt/repoprompt-ce)**：RepoPrompt 社区版，面向 AI 编码 agent 的 macOS 原生上下文工程应用，附带 MCP CLI
 - **[DevProjex](https://github.com/Avazbek22/DevProjex)**：通过 GUI、TUI、CLI 和只读 MCP 服务，构建整洁且具备 token 感知的项目上下文，并提供实时预览、MCP 模式强制凭据脱敏、Git 范围和语法感知压缩。
