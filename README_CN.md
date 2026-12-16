@@ -380,6 +380,7 @@ LangChain 更多文章：
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)**：只读的 CLAUDE.md、AGENTS.md、GEMINI.md 和 SKILL.md 检查工具（CLI 和 MCP server），列出每个 agent 启动时实际加载哪些文件、哪些因大小上限被截断，并估算每个文件的 token 开销
 - **[ApeMind](https://apemind.ai/)**：企业级 RAG、知识库与 AI Agent 上下文检索平台，融合向量、全文、知识图谱与多模态检索，支持 MinerU / Mistral OCR / LlamaParse 文档解析、外部 MCP 工具集成、版本化问答集评测与私有化部署（开源内核：[ApeRAG](https://github.com/apecloud/ApeRAG)）
 - **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)**：面向编程智能体的基于 AST 的语义代码搜索——`ccc` 用 tree-sitter 按语法切分仓库代码，在本地或通过云端模型生成嵌入并存入 sqlite-vec，增量更新索引，并通过 CLI、Agent Skill 和 stdio MCP 服务器提供语义搜索与相似代码查找，可接入 Claude Code、Codex、Cursor、OpenCode 及任何 MCP 客户端
+- **[taming-agents](https://github.com/xiaoyuyu6420/taming-agents)**：让强模型只负责出题和判卷、便宜模型执行的实战手册。提供工具无关的管家人格、六个 Agent Skills（intake、prior-art、spec、accept、report、unstick），以及每个主张都带证据和边界的中英双语打法。可作为 Claude Code、Codex 或 ZCode 插件安装。MIT + CC BY 4.0
 
 ### 开发框架
 
