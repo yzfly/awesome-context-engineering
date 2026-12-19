@@ -474,6 +474,8 @@ LangChain 更多文章：
 - **[Forgetless](https://github.com/pzzaworks/forgetless)**：Rust 库（MIT），对文本、代码、PDF 和图片进行分块和去重，并用本地嵌入模型打分，把大量输入压缩到指定的 token 预算内；也可作为 HTTP 服务运行
 - **[Mirabase](https://github.com/mirabase/mirabase)**：开源的智能体上下文引擎，为带版本的文件建索引并提炼出带出处的记忆，再由上下文组装按 token 预算返回任务所需的段落与记忆，支持 REST 和 MCP
 
+- **[PasteCut](https://github.com/mglgulyash/pastecut)**：缩短提示词、隐藏密钥、节省 AI 额度。本地运行，开源。
+
 ### 生产工具
 
 - **Claude Code**：自动压缩context管理
