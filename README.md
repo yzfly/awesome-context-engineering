@@ -476,6 +476,8 @@ Why compacting an agent's context is lossy compression, not free summarization â
 - **[Forgetless](https://github.com/pzzaworks/forgetless)**: Rust library (MIT) that fits large inputs into a token budget by chunking and deduplicating text, code, PDFs and images and scoring the chunks with local embeddings; also runs as an HTTP server
 - **[Mirabase](https://github.com/mirabase/mirabase)**: Open-source engine combining versioned files, indexed search, and source-cited agent memory, with a context compiler that returns the passages and memories a task needs within a token budget over REST and MCP
 
+- [PasteCut](https://github.com/mglgulyash/pastecut): Shrink prompts, hide secrets, save AI credits. Local, open source.
+
 ### Production Tools
 
 - **Claude Code**: Auto-compact context management
