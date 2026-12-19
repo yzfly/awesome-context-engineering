@@ -477,6 +477,7 @@ Why compacting an agent's context is lossy compression, not free summarization �
 - **[Mirabase](https://github.com/mirabase/mirabase)**: Open-source engine combining versioned files, indexed search, and source-cited agent memory, with a context compiler that returns the passages and memories a task needs within a token budget over REST and MCP
 
 - **[longctx-proxy](https://github.com/abddba1313-art/longctx-proxy)**: OpenAI-compatible proxy that monitors what a model still remembers across long conversations (per-anchor echo rate, canary/cold probes, live baseline line chart) and optionally does prefix-stable, cache-aware compression; includes a deterministic loop guard for verbatim repetition in weak local models (Apache-2.0, Windows GUI)
+- **[llm-digest-fidelity](https://github.com/abddba1313-art/llm-digest-fidelity)**: Measurements on LLM-based context compression, four findings from real documents — a "denser" rewrite prompt dropped fact recall from 56.0% to 27.1–39.5%; at 3:1, 59% recall did not hurt answer accuracy (87.5% raw vs 91.7% digest) but collapsed digests (3% of documents) scored 0/8 vs 6/8 for the truncation fallback; digest amortisation numbers; the harness is now bundled in longctx-proxy as `bench/fidelity_bench.py` (Apache-2.0)
 
 ### Production Tools
 
