@@ -474,6 +474,8 @@ LangChain 更多文章：
 - **[Forgetless](https://github.com/pzzaworks/forgetless)**：Rust 库（MIT），对文本、代码、PDF 和图片进行分块和去重，并用本地嵌入模型打分，把大量输入压缩到指定的 token 预算内；也可作为 HTTP 服务运行
 - **[Mirabase](https://github.com/mirabase/mirabase)**：开源的智能体上下文引擎，为带版本的文件建索引并提炼出带出处的记忆，再由上下文组装按 token 预算返回任务所需的段落与记忆，支持 REST 和 MCP
 
+- **[longctx-proxy](https://github.com/abddba1313-art/longctx-proxy)**：OpenAI 兼容代理，持续监测长对话里模型还记得多少（逐锚点回声率、冷/探针召回、实时基线折线图），可选做前缀稳定、缓存感知的压缩；内置针对本地弱模型逐字复读的确定性循环护栏（Apache-2.0，Windows GUI）
+
 ### 生产工具
 
 - **Claude Code**：自动压缩context管理
