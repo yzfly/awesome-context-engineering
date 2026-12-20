@@ -486,6 +486,7 @@ LangChain 更多文章：
 - **[Aident Loadout](https://aident.ai/)**：托管的 MCP 服务器、CLI 与 Skill，用于管理智能体的工具 context：智能体按意图搜索动作，只为实际执行的动作读取实时 schema，可直接使用 400+ 专家编写的 Skills；API 密钥保存在 Aident Vault 中，不进入模型 context
 - **[catude](https://github.com/catude/catude)**：面向 Claude Code 的免费开源（MIT）终端应用：显示每个会话加载进 context 窗口的内容，可按项目关闭 skills 和 MCP 服务器，并说明 token 花在哪里（`catude why`）
 - **[Sharpen](https://github.com/melthond/sharpen)**：Claude Code 插件，开启后从对话、代码库以及已安装的技能、代理和 MCP 工具中为每条提示词补全上下文，并在执行前展示改写后的提示词供你确认
+- **[mcp-tax](https://github.com/gentle-hui-grok/mcp-tax)**：審計已安裝 MCP 伺服器的 token 稅——按 token 數與 context window 佔比排名工具定義、標記未使用工具，並可在 CI 以 token 預算把關
 
 ## 💡 专家观点
 
