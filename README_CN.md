@@ -98,6 +98,7 @@ Context工程是对大语言模型(LLM)信息负载的系统性优化。它包�
 - [Improved token efficiency for longer agent runs（Cursor）](https://cursor.com/blog/improved-token-efficiency) —— 精简系统提示、按需加载工具、提升缓存复用、压缩文件读取、合理使用子智能体
 - [Free the models: Harness design at the frontier（Replit）](https://replit.com/blog/free-the-models) —— 由主智能体决定子智能体的层级与投入，而非固定路由
 - [The Anatomy of Harness Engineering（Google）](https://developers.googleblog.com/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents) —— 如何评估、迭代与防护编程智能体
+- [为什么编程智能体越来越擅长使用 Bash](https://promptblueprints.tech/x-posts/why-coding-agents-are-getting-better-at-bash/) —— 展示编程智能体如何用 Python 脚本和 SQLite 在模型上下文之外汇总日志
 - [Improving Deep Agents with harness engineering（LangChain）](https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering) —— 只改 harness，Terminal Bench 2.0 从 52.8 提升到 66.5
 - [How we cut GitLab Duo Code Review's cost by 98%（AI21）](https://www.ai21.com/blog/gitlab-case-study/) —— 按阶段选择模型并控制每阶段读取的上下文量
 - [A Smarter Model Won't Save Your Bad Harness（Cerebras）](https://www.cerebras.ai/blog/a-smarter-model-won-t-save-your-bad-harness)

@@ -98,6 +98,7 @@ Key insights from building a production AI agent:
 - [Improved token efficiency for longer agent runs (Cursor)](https://cursor.com/blog/improved-token-efficiency) — trim the system prompt, load tools only when needed, improve cache reuse, compress file reads, use subagents strategically
 - [Free the models: Harness design at the frontier (Replit)](https://replit.com/blog/free-the-models) — let the main agent decide subagent depth and effort instead of a fixed router
 - [The Anatomy of Harness Engineering (Google)](https://developers.googleblog.com/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents) — how to evaluate, iterate and guard coding agents
+- [Why Coding Agents Are Getting Better at Bash](https://promptblueprints.tech/x-posts/why-coding-agents-are-getting-better-at-bash/) — how a coding agent can use Python and SQLite to summarize logs outside the model context
 - [Improving Deep Agents with harness engineering (LangChain)](https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering) — Terminal Bench 2.0 from 52.8 to 66.5 by changing only the harness
 - [How we cut GitLab Duo Code Review's cost by 98% (AI21)](https://www.ai21.com/blog/gitlab-case-study/) — per-stage model choice and how much context each stage reads
 - [A Smarter Model Won't Save Your Bad Harness (Cerebras)](https://www.cerebras.ai/blog/a-smarter-model-won-t-save-your-bad-harness)
