@@ -380,6 +380,7 @@ LangChain 更多文章：
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)**：只读的 CLAUDE.md、AGENTS.md、GEMINI.md 和 SKILL.md 检查工具（CLI 和 MCP server），列出每个 agent 启动时实际加载哪些文件、哪些因大小上限被截断，并估算每个文件的 token 开销
 - **[ApeMind](https://apemind.ai/)**：企业级 RAG、知识库与 AI Agent 上下文检索平台，融合向量、全文、知识图谱与多模态检索，支持 MinerU / Mistral OCR / LlamaParse 文档解析、外部 MCP 工具集成、版本化问答集评测与私有化部署（开源内核：[ApeRAG](https://github.com/apecloud/ApeRAG)）
 - **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)**：面向编程智能体的基于 AST 的语义代码搜索——`ccc` 用 tree-sitter 按语法切分仓库代码，在本地或通过云端模型生成嵌入并存入 sqlite-vec，增量更新索引，并通过 CLI、Agent Skill 和 stdio MCP 服务器提供语义搜索与相似代码查找，可接入 Claude Code、Codex、Cursor、OpenCode 及任何 MCP 客户端
+- **[TASKS.md](https://github.com/taskade/tasks.md)**：一种开放的 Markdown 格式（Apache-2.0），用于编程智能体在仓库中维护的构建台账：逐条记录需求及其状态与证据、未决问题、明确排除的范围、带日期的里程碑和长期有效的事实，让新会话或其他智能体从文件而不是丢失的上下文窗口开始；附带规范、示例和 Agent Skill（`npx skills add taskade/tasks.md`）
 
 ### 开发框架
 
