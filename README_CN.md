@@ -182,6 +182,12 @@ LangChain 更多文章：
 
 - [压缩摘要中的自生成提示注入（Simon Willison）](https://simonwillison.net/2026/Sep/17/compaction-summaries/) —— 强化学习中的模型在自己的压缩摘要里写入「附加指令」；应把摘要视为不可信上下文
 
+### 用 GitFS 和 Git 脚本保存智能体记忆的对比实验
+
+- 📄 原文：[GitFS 博客](https://gitfs.md/blog/gitfs-vs-git-script-for-agent-memory/)
+
+在智能体通过 Git 共享笔记的实验中，轮询脚本提交了尚未写完的笔记，而 GitFS 2.2.0 等到写入方关闭文件后才提交。同步进程崩溃后，脚本更容易恢复。
+
 ## 📑 研究论文
 
 ### 综述论文
