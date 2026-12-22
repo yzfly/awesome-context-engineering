@@ -473,6 +473,7 @@ LangChain 更多文章：
 - **[cocomem](https://github.com/cocoindex-io/cocomem)**：在本地搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话历史，对磁盘上已有的日志建立 SQLite FTS5 全文索引，无需模型，提供 CLI 和 MCP 服务器
 - **[Forgetless](https://github.com/pzzaworks/forgetless)**：Rust 库（MIT），对文本、代码、PDF 和图片进行分块和去重，并用本地嵌入模型打分，把大量输入压缩到指定的 token 预算内；也可作为 HTTP 服务运行
 - **[Mirabase](https://github.com/mirabase/mirabase)**：开源的智能体上下文引擎，为带版本的文件建索引并提炼出带出处的记忆，再由上下文组装按 token 预算返回任务所需的段落与记忆，支持 REST 和 MCP
+- **[Nuttle 囤囤鼠](https://nuttle.dev/en/claude-code-mcp/)**：开源（AGPL-3.0）的 macOS、Windows 桌面应用，把本人看过的帖子、评论树、群聊、视频和邮件存进本机资料库，通过 MCP 提供给 Claude Code、Codex 等客户端；一次调用取回整棵评论树，并能对回原文
 
 ### 生产工具
 
