@@ -312,6 +312,10 @@ LangChain 更多文章：
    - 实战 AI agents 手册，涵盖 agentic 工作流与多智能体架构
    - 横跨 LangGraph、MCP/A2A、上下文工程、agent 记忆、评估与可观测性
 
+8. **[Context Engineering Explained (systemdesign.academy)](https://www.systemdesign.academy/context-engineering)**
+   - 通俗讲解 agent 的上下文窗口里该放什么、该省略什么、以什么顺序放
+   - 含实测：工具数量、检索文档数量、文档顺序，以及长时间运行的 agent 成本增长
+
 ### 2026 上下文工程新动向：Harness、Skills 与协议
 
 - **[deepseek-harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)**：DeepSeek 官方开源 Agent 框架（2026-08）。追加式会话日志是模型上下文的*唯一*来源（"模型可见即已记录"），提示分节、工具 schema、技能与子 Agent 全部以可替换插件组合——上下文装配的参考设计
