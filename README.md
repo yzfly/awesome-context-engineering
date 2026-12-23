@@ -181,6 +181,12 @@ Why compacting an agent's context is lossy compression, not free summarization �
 
 - [Self-generated prompt injections in compaction summaries (Simon Willison)](https://simonwillison.net/2026/Sep/17/compaction-summaries/) — a model under RL wrote "additional instructions" into its own compaction summary; treat summaries as untrusted context
 
+### CLAUDE.md vs AGENTS.md: Which File Each Agent Reads
+
+- 📄 Original: [orbi.build](https://orbi.build/blog/claude-md-vs-agents-md/)
+
+Tested comparison of which instruction file Claude Code (v2.1.277 and later, and earlier), Codex, Pi, OpenCode, Cursor, and Copilot actually read, with a read-order/priority table and coexistence practices (maintain only AGENTS.md and symlink or redirect CLAUDE.md to it). [Chinese version](https://orbi.build/zh/blog/claude-md-vs-agents-md/) also available.
+
 ## 📑 Research Papers
 
 ### Survey Papers
