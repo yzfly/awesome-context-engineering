@@ -182,6 +182,12 @@ LangChain 更多文章：
 
 - [压缩摘要中的自生成提示注入（Simon Willison）](https://simonwillison.net/2026/Sep/17/compaction-summaries/) —— 强化学习中的模型在自己的压缩摘要里写入「附加指令」；应把摘要视为不可信上下文
 
+### CLAUDE.md 与 AGENTS.md：各智能体实际读取哪个文件
+
+- 📄 原文：[orbi.build](https://orbi.build/blog/claude-md-vs-agents-md/)
+
+实测对比 Claude Code（v2.1.277 起与之前）、Codex、Pi、OpenCode、Cursor、Copilot 各读取哪个指令文件，附读取顺序/优先级表与共存做法（只维护 AGENTS.md、将 CLAUDE.md 软链或重定向到它）。另有[中文版](https://orbi.build/zh/blog/claude-md-vs-agents-md/)。
+
 ## 📑 研究论文
 
 ### 综述论文
