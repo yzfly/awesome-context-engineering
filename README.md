@@ -388,7 +388,6 @@ Why compacting an agent's context is lossy compression, not free summarization â
 ### Development Frameworks
 
 - **[LangGraph](https://langchain-ai.github.io/langgraph/)**: Low-level orchestration framework for context management
-- 
 - **[LangSmith](https://docs.smith.langchain.com/)**: Agent tracing and evaluation platform
 - **[LangMem](https://langchain-ai.github.io/langmem/)**: Memory management abstractions
 
