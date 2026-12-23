@@ -383,6 +383,7 @@ Why compacting an agent's context is lossy compression, not free summarization �
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)**: Read-only linter and MCP server for CLAUDE.md, AGENTS.md, GEMINI.md and SKILL.md that shows which files each agent loads at session start, what gets cut by size limits (such as Codex's 32 KiB AGENTS.md budget) and an estimated token cost per file
 - **[ApeMind](https://apemind.ai/)**: Enterprise RAG, knowledge base, and AI agent platform combining vector, full-text, knowledge graph, and multimodal context retrieval with configurable document parsing (MinerU, Mistral OCR, LlamaParse), MCP tool integration, versioned Q&A evaluation, and private deployment (open-source core: [ApeRAG](https://github.com/apecloud/ApeRAG))
 - **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)**: AST-based semantic code search for coding agents — `ccc` chunks the repository with tree-sitter, embeds the chunks locally or through a cloud model into sqlite-vec, re-indexes incrementally, and serves search and similar-code lookup through a CLI, an agent skill and a stdio MCP server for Claude Code, Codex, Cursor, OpenCode and any MCP client
+- **[SRP (Smart Repository Protocol)](https://github.com/DevSmartSrp/smart-repository-protocol)**: Open specification, schemas, templates and a reference validator that turn a repository into a structured knowledge unit for AI agents — declared identity, contracts, formal unknowns and change impact kept next to the code in a `.srp/` layer
 
 ### Development Frameworks
 
