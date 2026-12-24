@@ -473,7 +473,7 @@ LangChain 更多文章：
 - **[cocomem](https://github.com/cocoindex-io/cocomem)**：在本地搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话历史，对磁盘上已有的日志建立 SQLite FTS5 全文索引，无需模型，提供 CLI 和 MCP 服务器
 - **[Forgetless](https://github.com/pzzaworks/forgetless)**：Rust 库（MIT），对文本、代码、PDF 和图片进行分块和去重，并用本地嵌入模型打分，把大量输入压缩到指定的 token 预算内；也可作为 HTTP 服务运行
 - **[Mirabase](https://github.com/mirabase/mirabase)**：开源的智能体上下文引擎，为带版本的文件建索引并提炼出带出处的记忆，再由上下文组装按 token 预算返回任务所需的段落与记忆，支持 REST 和 MCP
-- **[FewerOC](https://github.com/DanielStrandt/FewerOC)**：面向 OpenCode V2 的零配置插件，在每次模型请求前以确定性方式缩减旧的工具输出、日志、被取代的文件读取和冗长的 JSON，并保留带摘要校验的恢复句柄，使被省略的内容可按需还原。单文件、无依赖、无遥测、无额外模型调用；在 v1.5.1 上的 2,240 次实时 A/B 测试中汇总 token 用量降低 39.3%（各模型 29.2%–42.1%；部分小任务类别为负；未在 v1.5.4 上重跑实时矩阵）。免费专有软件（非开源）。
+- **[FewerOC](https://github.com/RUBRIC2013/FewerOC)**：面向 OpenCode V2 的零配置插件，在每次模型请求前以确定性方式缩减旧的工具输出、日志、被取代的文件读取和冗长的 JSON，并保留带摘要校验的恢复句柄，使被省略的内容可按需还原。单文件、无依赖、无遥测、无额外模型调用；在 v1.5.1 上的 2,240 次实时 A/B 测试中汇总 token 用量降低 39.3%（各模型 29.2%–42.1%；部分小任务类别为负；未在 v1.5.7 上重跑实时矩阵）。免费专有软件（非开源）。
 
 ### 生产工具
 
