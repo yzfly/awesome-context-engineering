@@ -182,6 +182,13 @@ LangChain 更多文章：
 
 - [压缩摘要中的自生成提示注入（Simon Willison）](https://simonwillison.net/2026/Sep/17/compaction-summaries/) —— 强化学习中的模型在自己的压缩摘要里写入「附加指令」；应把摘要视为不可信上下文
 
+### AI 智能体的上下文工程：分步讲解（CeQuest）
+
+- 🎥 视频：[YouTube](https://youtu.be/yGYQ0EOytd0)（英文，21 分钟）
+- 📄 笔记：[cequest.me](https://cequest.me/notes/context-engineering)
+
+跟随一次真实记录的 13 步编程智能体运行：每次调用包含什么，上下文组装器如何选择、排序和精简内容，以及实测的 token 与缓存取舍。
+
 ## 📑 研究论文
 
 ### 综述论文
