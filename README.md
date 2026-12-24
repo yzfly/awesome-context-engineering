@@ -181,6 +181,13 @@ Why compacting an agent's context is lossy compression, not free summarization �
 
 - [Self-generated prompt injections in compaction summaries (Simon Willison)](https://simonwillison.net/2026/Sep/17/compaction-summaries/) — a model under RL wrote "additional instructions" into its own compaction summary; treat summaries as untrusted context
 
+### Context Engineering for AI Agents, Explained Step by Step (CeQuest)
+
+- 🎥 Video: [YouTube](https://youtu.be/yGYQ0EOytd0) (21 min)
+- 📄 Notes: [cequest.me](https://cequest.me/notes/context-engineering)
+
+Follows one recorded 13-step coding-agent run: what each call contains, how a context assembler selects, orders and reduces it, and the measured token and cache trade-offs.
+
 ## 📑 Research Papers
 
 ### Survey Papers
