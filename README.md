@@ -315,6 +315,11 @@ Why compacting an agent's context is lossy compression, not free summarization â
    - Practical AI agents handbook covering agentic workflows and multi-agent architecture
    - Spans LangGraph, MCP/A2A, context engineering, agent memory, evaluation, and observability
 
+8. **[Adaptive Agent Memory Research](https://github.com/krapcys1-maker/adaptive-agent-memory-research)**
+   - Controlled tests of what helps in an agent's memory: the same model plays the same text games with no memory, with filler of about the same length, and with solved examples or notes
+   - Covers dates and order of old notes, what is lost when old notes are deleted, and how to word a lesson
+   - Raw records are public, and results where memory did not help are published too
+
 ### Context Engineering in 2026: Harnesses, Skills & Protocols
 
 - **[deepseek-harness (dsh)](https://github.com/deepseek-ai/deepseek-harness)**: DeepSeek's official open-source agent harness (Aug 2026). Its append-only session log is the *only* source of model context ("model-visible means logged"), with prompt sections, tool schemas, skills and sub-agents all composed as swappable plugins â€” a reference design for context assembly
