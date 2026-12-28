@@ -327,6 +327,7 @@ LangChain 更多文章：
 - **[durable-harness](https://github.com/vercel-labs/durable-harness)**：在 Vercel Workflow 上持久运行 Claude Code、Codex、OpenCode、Pi 或 fx，记录每一步模型/工具调用，崩溃后可续跑（[博客](https://vercel.com/blog/making-every-harness-durable)）
 - **[Raven](https://github.com/EverMind-AI/Raven)**：开源多智能体 harness，把 agent loop 拆成 Memory、Planning、Capability、Action 四个解耦的策略模块，由实验性的 Curator 逐 Agent 改写、验证通过后才安装；Host Agent 把复杂任务规划为 DAG，分派给内置与第三方 Agent
 - **[rulelab](https://github.com/diegoperezg7/rulelab)**：对 AGENTS.md / CLAUDE.md 做逐条消融（leave-one-out）——在真实的 bug 修复任务上分别去掉每条规则运行编码智能体，报告成功率变化（bootstrap 区间）以及每条规则的 token 成本
+- **[testbud](https://github.com/zernie/testbud)**：相当于 Claude Code 配置的 ESLint 和 Jest。可以测试某条 `CLAUDE.md` 规则是否真的起作用还是只占用上下文、skill 是否会被触发、hook 是否拦住了该拦的操作；`npx testbud audit` 会给整个配置打 A 到 F 的分
 
 ### Context工程系统与工具包
 
