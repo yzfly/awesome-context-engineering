@@ -380,6 +380,7 @@ LangChain 更多文章：
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)**：只读的 CLAUDE.md、AGENTS.md、GEMINI.md 和 SKILL.md 检查工具（CLI 和 MCP server），列出每个 agent 启动时实际加载哪些文件、哪些因大小上限被截断，并估算每个文件的 token 开销
 - **[ApeMind](https://apemind.ai/)**：企业级 RAG、知识库与 AI Agent 上下文检索平台，融合向量、全文、知识图谱与多模态检索，支持 MinerU / Mistral OCR / LlamaParse 文档解析、外部 MCP 工具集成、版本化问答集评测与私有化部署（开源内核：[ApeRAG](https://github.com/apecloud/ApeRAG)）
 - **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)**：面向编程智能体的基于 AST 的语义代码搜索——`ccc` 用 tree-sitter 按语法切分仓库代码，在本地或通过云端模型生成嵌入并存入 sqlite-vec，增量更新索引，并通过 CLI、Agent Skill 和 stdio MCP 服务器提供语义搜索与相似代码查找，可接入 Claude Code、Codex、Cursor、OpenCode 及任何 MCP 客户端
+- **[PaceHelm](https://github.com/vincent-lxc/pacehelm)**：Apache-2.0 开源 TypeScript 控制平面（`@pacehelm/core`，v0.4.0 早期版本），包裹在有状态多轮智能体宿主每轮调用之外运行（非第三方 LLM API 代理/网关）：会话内保持主模型与稳定系统前缀逐字节不变以保护 Prompt KV-Cache，将只读规划约束注入易变提示层，把多步改盘隔离到临时 Worker 执行并做确定性 diff/语法校验，内置离线合成额度回放与本地环回 AG-UI 对比桥接 CLI
 
 ### 开发框架
 
