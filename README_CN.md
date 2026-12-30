@@ -380,6 +380,7 @@ LangChain 更多文章：
 - **[AsItIs](https://github.com/Katta041/asitis-agent-tools)**：只读的 CLAUDE.md、AGENTS.md、GEMINI.md 和 SKILL.md 检查工具（CLI 和 MCP server），列出每个 agent 启动时实际加载哪些文件、哪些因大小上限被截断，并估算每个文件的 token 开销
 - **[ApeMind](https://apemind.ai/)**：企业级 RAG、知识库与 AI Agent 上下文检索平台，融合向量、全文、知识图谱与多模态检索，支持 MinerU / Mistral OCR / LlamaParse 文档解析、外部 MCP 工具集成、版本化问答集评测与私有化部署（开源内核：[ApeRAG](https://github.com/apecloud/ApeRAG)）
 - **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)**：面向编程智能体的基于 AST 的语义代码搜索——`ccc` 用 tree-sitter 按语法切分仓库代码，在本地或通过云端模型生成嵌入并存入 sqlite-vec，增量更新索引，并通过 CLI、Agent Skill 和 stdio MCP 服务器提供语义搜索与相似代码查找，可接入 Claude Code、Codex、Cursor、OpenCode 及任何 MCP 客户端
+- **[Instruction Health](https://github.com/ivan-magda/instruction-health-skills)**：两个用于 AGENTS.md、CLAUDE.md 和 MEMORY.md 的 Agent Skill。一个在智能体添加新规则前，检查这条规则是否该写进文件；另一个用来精简过长的文件，修改前会先给出方案让你确认。MIT
 
 ### 开发框架
 
