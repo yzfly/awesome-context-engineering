@@ -327,6 +327,7 @@ LangChain 更多文章：
 - **[durable-harness](https://github.com/vercel-labs/durable-harness)**：在 Vercel Workflow 上持久运行 Claude Code、Codex、OpenCode、Pi 或 fx，记录每一步模型/工具调用，崩溃后可续跑（[博客](https://vercel.com/blog/making-every-harness-durable)）
 - **[Raven](https://github.com/EverMind-AI/Raven)**：开源多智能体 harness，把 agent loop 拆成 Memory、Planning、Capability、Action 四个解耦的策略模块，由实验性的 Curator 逐 Agent 改写、验证通过后才安装；Host Agent 把复杂任务规划为 DAG，分派给内置与第三方 Agent
 - **[rulelab](https://github.com/diegoperezg7/rulelab)**：对 AGENTS.md / CLAUDE.md 做逐条消融（leave-one-out）——在真实的 bug 修复任务上分别去掉每条规则运行编码智能体，报告成功率变化（bootstrap 区间）以及每条规则的 token 成本
+- **[awesome-cli-for-agents](https://github.com/PerrinYong/awesome-cli-for-agents)**：面向编码智能体的按需 CLI 选型路由技能（`SKILL.md`、`FOR_AGENTS.md`、`llms.txt`）与沙盒评测工具包，收录 118 款零常驻 MCP schema 开销的非交互式命令行工具（`--json`、无头运行、`--dry-run`）与 4 份规范，附 83 款本地二进制实测与 5 套可复现 `o200k_base` 输出压缩基准
 
 ### Context工程系统与工具包
 
