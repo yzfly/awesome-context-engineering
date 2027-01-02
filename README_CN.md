@@ -473,6 +473,7 @@ LangChain 更多文章：
 - **[cocomem](https://github.com/cocoindex-io/cocomem)**：在本地搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话历史，对磁盘上已有的日志建立 SQLite FTS5 全文索引，无需模型，提供 CLI 和 MCP 服务器
 - **[Forgetless](https://github.com/pzzaworks/forgetless)**：Rust 库（MIT），对文本、代码、PDF 和图片进行分块和去重，并用本地嵌入模型打分，把大量输入压缩到指定的 token 预算内；也可作为 HTTP 服务运行
 - **[Mirabase](https://github.com/mirabase/mirabase)**：开源的智能体上下文引擎，为带版本的文件建索引并提炼出带出处的记忆，再由上下文组装按 token 预算返回任务所需的段落与记忆，支持 REST 和 MCP
+- **[prompt-cache-lint](https://github.com/CaskeyCoding/prompt-cache-lint)**：命令行工具与 pre-commit 钩子（MIT），标记提示词静态部分中会变化的值，以及工具 schema 数组中或两次渲染之间不稳定的 JSON 键顺序；只读取文件，不能证明服务商缓存命中
 
 ### 生产工具
 
